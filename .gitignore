@@ -1,0 +1,22 @@
+
+# Xcode build products and caches
+build/
+DerivedData/
+*.xcarchive
+*.xcresult
+
+# Personal Xcode settings
+xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager build output
+.build/
+.swiftpm/
+
+# macOS Finder metadata
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
